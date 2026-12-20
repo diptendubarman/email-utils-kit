@@ -1,0 +1,41 @@
+{
+  "name": "email-utils-kit",
+  "version": "1.0.3",
+  "description": "Lightweight and powerful email analysis toolkit for Node.js and TypeScript. Validates format, disposable emails, role-based addresses, public providers and MX records.",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest"
+  },
+  "type": "module",
+  "author": "Diptendu Barman <dip.codes9@gmail.com>",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "email-providers": "^2.18.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "email",
+    "validator",
+    "disposable",
+    "mx",
+    "smtp",
+    "email-check"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dipcodes9/email-utils-kit.git"
+  },
+  "homepage": "https://github.com/dipcodes9/email-utils-kit#readme",
+  "bugs": {
+    "url": "https://github.com/dipcodes9/email-utils-kit/issues"
+  },
+  "license": "MIT"
+}
